@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#cb785c"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6f9"
+textColor = "#1f2937"
+linkColor = "#cb785c"
+borderColor = "#cbd5e1"
+showWidgetBorder = true
+baseRadius = "0.6rem"
+buttonRadius = "full"
+headingFontWeights = [600, 600, 500, 500, 500, 500]
+headingFontSizes = ["2.5rem", "1.75rem", "1.25rem"]
+codeBackgroundColor = "#f1f5f9"
+showSidebarBorder = true
+chartCategoricalColors = ["#0ea5e9", "#059669", "#fbbf24"]
