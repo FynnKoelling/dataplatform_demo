@@ -311,8 +311,3 @@ if st.button("Impact analysis", type="primary"):
                 st.code(hit.get("context") or hit["snippet"], language="python")
     else:
         st.write("No code references found.")
-
-
-    st.subheader("Affected Lineage Diagram")
-    impact_mermaid = build_impact_lineage_mermaid(report, scenario_cfg)
-    st.mermaid_chart(impact_mermaid, width="stretch")
